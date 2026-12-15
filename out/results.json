@@ -1,0 +1,814 @@
+[
+ {
+  "id": "s1",
+  "text": "同時用我 comment 好似無咩 mindset，唔該",
+  "ref": "同時用我comment好似無咩mindset唔該",
+  "keywords": [
+   "comment",
+   "mindset"
+  ],
+  "runs": [
+   {
+    "run": 1,
+    "sinji_rate": 170,
+    "sinji": {
+     "audio": "audio/s1_sinji_01.wav",
+     "asr": "同時用我command好似冇咩mint shot 唔該",
+     "cer": 0.25,
+     "hits": {
+      "comment": false,
+      "mindset": false
+     },
+     "dur": 4.09,
+     "gen_sec": 1.57
+    },
+    "qwen_seed": 1,
+    "qwen": {
+     "audio": "audio/s1_qwen_01.wav",
+     "asr": "同時用我comment好似無咩mindset，唔該。",
+     "cer": 0.0,
+     "hits": {
+      "comment": true,
+      "mindset": true
+     },
+     "dur": 5.6,
+     "gen_sec": 1.76
+    }
+   },
+   {
+    "run": 2,
+    "sinji_rate": 140,
+    "sinji": {
+     "audio": "audio/s1_sinji_02.wav",
+     "asr": "同事用我poemnt好似冇咩mint shit 唔該",
+     "cer": 0.3333,
+     "hits": {
+      "comment": false,
+      "mindset": false
+     },
+     "dur": 4.5,
+     "gen_sec": 0.8
+    },
+    "qwen_seed": 2,
+    "qwen": {
+     "audio": "audio/s1_qwen_02.wav",
+     "asr": "同時用我comment好似無咩mindset，唔該！",
+     "cer": 0.0,
+     "hits": {
+      "comment": true,
+      "mindset": true
+     },
+     "dur": 4.8,
+     "gen_sec": 1.63
+    }
+   },
+   {
+    "run": 3,
+    "sinji_rate": 155,
+    "sinji": {
+     "audio": "audio/s1_sinji_03.wav",
+     "asr": "同時用我command好似冇咩mint shot 唔該",
+     "cer": 0.25,
+     "hits": {
+      "comment": false,
+      "mindset": false
+     },
+     "dur": 4.09,
+     "gen_sec": 0.79
+    },
+    "qwen_seed": 3,
+    "qwen": {
+     "audio": "audio/s1_qwen_03.wav",
+     "asr": "同時用我comment好似無咩mindset，唔該。",
+     "cer": 0.0,
+     "hits": {
+      "comment": true,
+      "mindset": true
+     },
+     "dur": 5.04,
+     "gen_sec": 1.69
+    }
+   },
+   {
+    "run": 4,
+    "sinji_rate": 185,
+    "sinji": {
+     "audio": "audio/s1_sinji_04.wav",
+     "asr": "同時用我comment好似冇咩mint shirt 唔該",
+     "cer": 0.2083,
+     "hits": {
+      "comment": true,
+      "mindset": false
+     },
+     "dur": 3.94,
+     "gen_sec": 0.77
+    },
+    "qwen_seed": 4,
+    "qwen": {
+     "audio": "audio/s1_qwen_04.wav",
+     "asr": "同事用我comment好似無咩mindset，唔該",
+     "cer": 0.0417,
+     "hits": {
+      "comment": true,
+      "mindset": true
+     },
+     "dur": 5.12,
+     "gen_sec": 1.64
+    }
+   },
+   {
+    "run": 5,
+    "sinji_rate": 200,
+    "sinji": {
+     "audio": "audio/s1_sinji_05.wav",
+     "asr": "同時用我poemnt好似冇咩mint scent 唔該",
+     "cer": 0.2917,
+     "hits": {
+      "comment": false,
+      "mindset": false
+     },
+     "dur": 3.64,
+     "gen_sec": 0.77
+    },
+    "qwen_seed": 5,
+    "qwen": {
+     "audio": "audio/s1_qwen_05.wav",
+     "asr": "同時用我call名好似冇咩mindset，唔該。",
+     "cer": 0.2917,
+     "hits": {
+      "comment": false,
+      "mindset": true
+     },
+     "dur": 5.12,
+     "gen_sec": 1.65
+    }
+   },
+   {
+    "run": 6,
+    "sinji_rate": 160,
+    "sinji": {
+     "audio": "audio/s1_sinji_06.wav",
+     "asr": "同時用我command好似冇咩mint shot 唔該",
+     "cer": 0.25,
+     "hits": {
+      "comment": false,
+      "mindset": false
+     },
+     "dur": 4.09,
+     "gen_sec": 0.79
+    },
+    "qwen_seed": 6,
+    "qwen": {
+     "audio": "audio/s1_qwen_06.wav",
+     "asr": "同時有我comment，好似冇咩mindset，唔該。",
+     "cer": 0.0833,
+     "hits": {
+      "comment": true,
+      "mindset": true
+     },
+     "dur": 6.16,
+     "gen_sec": 1.85
+    }
+   },
+   {
+    "run": 7,
+    "sinji_rate": 175,
+    "sinji": {
+     "audio": "audio/s1_sinji_07.wav",
+     "asr": "同時用我command好似冇咩mint shot 唔該",
+     "cer": 0.25,
+     "hits": {
+      "comment": false,
+      "mindset": false
+     },
+     "dur": 4.09,
+     "gen_sec": 0.79
+    },
+    "qwen_seed": 7,
+    "qwen": {
+     "audio": "audio/s1_qwen_07.wav",
+     "asr": "同時用我comment好似冇咩mindset，唔該。",
+     "cer": 0.0417,
+     "hits": {
+      "comment": true,
+      "mindset": true
+     },
+     "dur": 5.28,
+     "gen_sec": 1.67
+    }
+   },
+   {
+    "run": 8,
+    "sinji_rate": 150,
+    "sinji": {
+     "audio": "audio/s1_sinji_08.wav",
+     "asr": "同事用我poemnt好似冇咩mint shit 唔該",
+     "cer": 0.3333,
+     "hits": {
+      "comment": false,
+      "mindset": false
+     },
+     "dur": 4.5,
+     "gen_sec": 0.82
+    },
+    "qwen_seed": 8,
+    "qwen": {
+     "audio": "audio/s1_qwen_08.wav",
+     "asr": "同事用我comment，好似冇咩mindset，唔該。",
+     "cer": 0.0833,
+     "hits": {
+      "comment": true,
+      "mindset": true
+     },
+     "dur": 5.28,
+     "gen_sec": 1.68
+    }
+   },
+   {
+    "run": 9,
+    "sinji_rate": 190,
+    "sinji": {
+     "audio": "audio/s1_sinji_09.wav",
+     "asr": "同時用我comment好似冇咩mindset，唔該",
+     "cer": 0.0417,
+     "hits": {
+      "comment": true,
+      "mindset": true
+     },
+     "dur": 3.79,
+     "gen_sec": 0.91
+    },
+    "qwen_seed": 9,
+    "qwen": {
+     "audio": "audio/s1_qwen_09.wav",
+     "asr": "同事用我call名，好似冇咩mindset，唔該。",
+     "cer": 0.3333,
+     "hits": {
+      "comment": false,
+      "mindset": true
+     },
+     "dur": 6.08,
+     "gen_sec": 1.85
+    }
+   },
+   {
+    "run": 10,
+    "sinji_rate": 165,
+    "sinji": {
+     "audio": "audio/s1_sinji_10.wav",
+     "asr": "同時用我command好似冇咩mint shot 唔該",
+     "cer": 0.25,
+     "hits": {
+      "comment": false,
+      "mindset": false
+     },
+     "dur": 4.09,
+     "gen_sec": 0.8
+    },
+    "qwen_seed": 10,
+    "qwen": {
+     "audio": "audio/s1_qwen_10.wav",
+     "asr": "同事用我comment好似冇咩mindset，唔該",
+     "cer": 0.0833,
+     "hits": {
+      "comment": true,
+      "mindset": true
+     },
+     "dur": 5.68,
+     "gen_sec": 1.78
+    }
+   }
+  ]
+ },
+ {
+  "id": "s2",
+  "text": "如果有 comment 我哋係咪 cancel 咗個會議先",
+  "ref": "如果有comment我哋係咪cancel咗個會議先",
+  "keywords": [
+   "comment",
+   "cancel"
+  ],
+  "runs": [
+   {
+    "run": 1,
+    "sinji_rate": 170,
+    "sinji": {
+     "audio": "audio/s2_sinji_01.wav",
+     "asr": "如果有poemant 我哋係咪cancel咗個會議先",
+     "cer": 0.12,
+     "hits": {
+      "comment": false,
+      "cancel": true
+     },
+     "dur": 3.88,
+     "gen_sec": 0.79
+    },
+    "qwen_seed": 1,
+    "qwen": {
+     "audio": "audio/s2_qwen_01.wav",
+     "asr": "如果有comment，我哋係咪cancel咗個會議先？",
+     "cer": 0.0,
+     "hits": {
+      "comment": true,
+      "cancel": true
+     },
+     "dur": 5.76,
+     "gen_sec": 1.81
+    }
+   },
+   {
+    "run": 2,
+    "sinji_rate": 140,
+    "sinji": {
+     "audio": "audio/s2_sinji_02.wav",
+     "asr": "如果有poemant 我哋係咪cancel咗個會議先",
+     "cer": 0.12,
+     "hits": {
+      "comment": false,
+      "cancel": true
+     },
+     "dur": 4.28,
+     "gen_sec": 0.82
+    },
+    "qwen_seed": 2,
+    "qwen": {
+     "audio": "audio/s2_qwen_02.wav",
+     "asr": "如果有comment，我哋係咪cancel咗個會議先？",
+     "cer": 0.0,
+     "hits": {
+      "comment": true,
+      "cancel": true
+     },
+     "dur": 5.44,
+     "gen_sec": 1.73
+    }
+   },
+   {
+    "run": 3,
+    "sinji_rate": 155,
+    "sinji": {
+     "audio": "audio/s2_sinji_03.wav",
+     "asr": "如果有poemant 我哋係咪cancel咗個會議先",
+     "cer": 0.12,
+     "hits": {
+      "comment": false,
+      "cancel": true
+     },
+     "dur": 3.88,
+     "gen_sec": 0.8
+    },
+    "qwen_seed": 3,
+    "qwen": {
+     "audio": "audio/s2_qwen_03.wav",
+     "asr": "如果有comment，我哋係咪cancel咗個會議先？",
+     "cer": 0.0,
+     "hits": {
+      "comment": true,
+      "cancel": true
+     },
+     "dur": 5.6,
+     "gen_sec": 1.76
+    }
+   },
+   {
+    "run": 4,
+    "sinji_rate": 185,
+    "sinji": {
+     "audio": "audio/s2_sinji_04.wav",
+     "asr": "如果有poement，我哋係咪cancel咗個會議先？",
+     "cer": 0.08,
+     "hits": {
+      "comment": false,
+      "cancel": true
+     },
+     "dur": 3.75,
+     "gen_sec": 0.79
+    },
+    "qwen_seed": 4,
+    "qwen": {
+     "audio": "audio/s2_qwen_04.wav",
+     "asr": "如果有comment，我哋係咪cancel咗個會議先？",
+     "cer": 0.0,
+     "hits": {
+      "comment": true,
+      "cancel": true
+     },
+     "dur": 6.08,
+     "gen_sec": 1.87
+    }
+   },
+   {
+    "run": 5,
+    "sinji_rate": 200,
+    "sinji": {
+     "audio": "audio/s2_sinji_05.wav",
+     "asr": "如果有poemant 我哋係咪cancel咗個會議先",
+     "cer": 0.12,
+     "hits": {
+      "comment": false,
+      "cancel": true
+     },
+     "dur": 3.47,
+     "gen_sec": 0.8
+    },
+    "qwen_seed": 5,
+    "qwen": {
+     "audio": "audio/s2_qwen_05.wav",
+     "asr": "如果有comment，我哋係咪cancel咗個會議先？",
+     "cer": 0.0,
+     "hits": {
+      "comment": true,
+      "cancel": true
+     },
+     "dur": 5.52,
+     "gen_sec": 1.76
+    }
+   }
+  ]
+ },
+ {
+  "id": "s3",
+  "text": "今日我想 check 下個 list 係咪準確",
+  "ref": "今日我想check下個list係咪準確",
+  "keywords": [
+   "check",
+   "list"
+  ],
+  "runs": [
+   {
+    "run": 1,
+    "sinji_rate": 170,
+    "sinji": {
+     "audio": "audio/s3_sinji_01.wav",
+     "asr": "今日我想check下個list係咪準確",
+     "cer": 0.0,
+     "hits": {
+      "check": true,
+      "list": true
+     },
+     "dur": 2.99,
+     "gen_sec": 0.76
+    },
+    "qwen_seed": 1,
+    "qwen": {
+     "audio": "audio/s3_qwen_01.wav",
+     "asr": "今日我想check下個list係咪準確。",
+     "cer": 0.0,
+     "hits": {
+      "check": true,
+      "list": true
+     },
+     "dur": 4.72,
+     "gen_sec": 1.6
+    }
+   },
+   {
+    "run": 2,
+    "sinji_rate": 140,
+    "sinji": {
+     "audio": "audio/s3_sinji_02.wav",
+     "asr": "今日我想check下個list係咪準確",
+     "cer": 0.0,
+     "hits": {
+      "check": true,
+      "list": true
+     },
+     "dur": 3.3,
+     "gen_sec": 0.79
+    },
+    "qwen_seed": 2,
+    "qwen": {
+     "audio": "audio/s3_qwen_02.wav",
+     "asr": "今日我想check下個list係咪準確",
+     "cer": 0.0,
+     "hits": {
+      "check": true,
+      "list": true
+     },
+     "dur": 4.96,
+     "gen_sec": 1.63
+    }
+   },
+   {
+    "run": 3,
+    "sinji_rate": 155,
+    "sinji": {
+     "audio": "audio/s3_sinji_03.wav",
+     "asr": "今日我想check下個list係咪準確",
+     "cer": 0.0,
+     "hits": {
+      "check": true,
+      "list": true
+     },
+     "dur": 2.99,
+     "gen_sec": 0.78
+    },
+    "qwen_seed": 3,
+    "qwen": {
+     "audio": "audio/s3_qwen_03.wav",
+     "asr": "今日我想check下個list係咪準確。",
+     "cer": 0.0,
+     "hits": {
+      "check": true,
+      "list": true
+     },
+     "dur": 5.12,
+     "gen_sec": 1.65
+    }
+   },
+   {
+    "run": 4,
+    "sinji_rate": 185,
+    "sinji": {
+     "audio": "audio/s3_sinji_04.wav",
+     "asr": "今日我想check下個list係咪準確",
+     "cer": 0.0,
+     "hits": {
+      "check": true,
+      "list": true
+     },
+     "dur": 2.89,
+     "gen_sec": 0.76
+    },
+    "qwen_seed": 4,
+    "qwen": {
+     "audio": "audio/s3_qwen_04.wav",
+     "asr": "今日我想check下個list係咪準確",
+     "cer": 0.0,
+     "hits": {
+      "check": true,
+      "list": true
+     },
+     "dur": 4.24,
+     "gen_sec": 1.48
+    }
+   },
+   {
+    "run": 5,
+    "sinji_rate": 200,
+    "sinji": {
+     "audio": "audio/s3_sinji_05.wav",
+     "asr": "今日我想check下個list係咪準確",
+     "cer": 0.0,
+     "hits": {
+      "check": true,
+      "list": true
+     },
+     "dur": 2.67,
+     "gen_sec": 0.76
+    },
+    "qwen_seed": 5,
+    "qwen": {
+     "audio": "audio/s3_qwen_05.wav",
+     "asr": "今日我想check下個list係咪準確",
+     "cer": 0.0,
+     "hits": {
+      "check": true,
+      "list": true
+     },
+     "dur": 5.04,
+     "gen_sec": 1.67
+    }
+   }
+  ]
+ },
+ {
+  "id": "s4",
+  "text": "呢個 project 嘅 deadline 係下個禮拜，記得 update 返個 schedule",
+  "ref": "呢個project嘅deadline係下個禮拜記得update返個schedule",
+  "keywords": [
+   "project",
+   "deadline",
+   "update",
+   "schedule"
+  ],
+  "runs": [
+   {
+    "run": 1,
+    "sinji_rate": 170,
+    "sinji": {
+     "audio": "audio/s4_sinji_01.wav",
+     "asr": "呢個project嘅deadline係下個禮拜，記得update返個schedule。",
+     "cer": 0.0,
+     "hits": {
+      "project": true,
+      "deadline": true,
+      "update": true,
+      "schedule": true
+     },
+     "dur": 5.46,
+     "gen_sec": 0.86
+    },
+    "qwen_seed": 1,
+    "qwen": {
+     "audio": "audio/s4_qwen_01.wav",
+     "asr": "呢個project嘅deadline係下個禮拜，記得update返個schedule。",
+     "cer": 0.0,
+     "hits": {
+      "project": true,
+      "deadline": true,
+      "update": true,
+      "schedule": true
+     },
+     "dur": 6.96,
+     "gen_sec": 2.05
+    }
+   },
+   {
+    "run": 2,
+    "sinji_rate": 140,
+    "sinji": {
+     "audio": "audio/s4_sinji_02.wav",
+     "asr": "呢個project嘅deadline係下個禮拜，記得update返個schedule。",
+     "cer": 0.0,
+     "hits": {
+      "project": true,
+      "deadline": true,
+      "update": true,
+      "schedule": true
+     },
+     "dur": 6.01,
+     "gen_sec": 0.86
+    },
+    "qwen_seed": 2,
+    "qwen": {
+     "audio": "audio/s4_qwen_02.wav",
+     "asr": "呢個project嘅deadline係下個禮拜，記得update返個schedule。",
+     "cer": 0.0,
+     "hits": {
+      "project": true,
+      "deadline": true,
+      "update": true,
+      "schedule": true
+     },
+     "dur": 7.28,
+     "gen_sec": 2.11
+    }
+   },
+   {
+    "run": 3,
+    "sinji_rate": 155,
+    "sinji": {
+     "audio": "audio/s4_sinji_03.wav",
+     "asr": "呢個project嘅deadline係下個禮拜，記得update返個schedule。",
+     "cer": 0.0,
+     "hits": {
+      "project": true,
+      "deadline": true,
+      "update": true,
+      "schedule": true
+     },
+     "dur": 5.46,
+     "gen_sec": 0.84
+    },
+    "qwen_seed": 3,
+    "qwen": {
+     "audio": "audio/s4_qwen_03.wav",
+     "asr": "呢個project嘅deadline係下個禮拜，記得update返個schedule。",
+     "cer": 0.0,
+     "hits": {
+      "project": true,
+      "deadline": true,
+      "update": true,
+      "schedule": true
+     },
+     "dur": 6.56,
+     "gen_sec": 1.95
+    }
+   },
+   {
+    "run": 4,
+    "sinji_rate": 185,
+    "sinji": {
+     "audio": "audio/s4_sinji_04.wav",
+     "asr": "呢個project嘅deadline係下個禮拜，記得update返個schedule。",
+     "cer": 0.0,
+     "hits": {
+      "project": true,
+      "deadline": true,
+      "update": true,
+      "schedule": true
+     },
+     "dur": 5.27,
+     "gen_sec": 0.86
+    },
+    "qwen_seed": 4,
+    "qwen": {
+     "audio": "audio/s4_qwen_04.wav",
+     "asr": "呢個project嘅deadline係下個禮拜，記得update返個schedule。",
+     "cer": 0.0,
+     "hits": {
+      "project": true,
+      "deadline": true,
+      "update": true,
+      "schedule": true
+     },
+     "dur": 7.6,
+     "gen_sec": 2.21
+    }
+   },
+   {
+    "run": 5,
+    "sinji_rate": 200,
+    "sinji": {
+     "audio": "audio/s4_sinji_05.wav",
+     "asr": "呢個project嘅deadline係下個禮拜，記得update返個schedule。",
+     "cer": 0.0,
+     "hits": {
+      "project": true,
+      "deadline": true,
+      "update": true,
+      "schedule": true
+     },
+     "dur": 4.87,
+     "gen_sec": 0.82
+    },
+    "qwen_seed": 5,
+    "qwen": {
+     "audio": "audio/s4_qwen_05.wav",
+     "asr": "呢個project嘅deadline係下個禮拜，記得update返個schedule。",
+     "cer": 0.0,
+     "hits": {
+      "project": true,
+      "deadline": true,
+      "update": true,
+      "schedule": true
+     },
+     "dur": 6.96,
+     "gen_sec": 2.07
+    }
+   }
+  ]
+ },
+ {
+  "id": "s5",
+  "text": "歡迎進入智能客服系統",
+  "ref": "歡迎進入智能客服系統",
+  "keywords": [],
+  "runs": [
+   {
+    "run": 1,
+    "sinji_rate": 170,
+    "sinji": {
+     "audio": "audio/s5_sinji_01.wav",
+     "asr": "歡迎進入智能客服系統",
+     "cer": 0.0,
+     "hits": {},
+     "dur": 2.54,
+     "gen_sec": 0.75
+    },
+    "qwen_seed": 1,
+    "qwen": {
+     "audio": "audio/s5_qwen_01.wav",
+     "asr": "歡迎進業智能客服系統。",
+     "cer": 0.1,
+     "hits": {},
+     "dur": 3.6,
+     "gen_sec": 1.38
+    }
+   },
+   {
+    "run": 2,
+    "sinji_rate": 140,
+    "sinji": {
+     "audio": "audio/s5_sinji_02.wav",
+     "asr": "歡迎進入智能客服系統",
+     "cer": 0.0,
+     "hits": {},
+     "dur": 2.79,
+     "gen_sec": 0.8
+    },
+    "qwen_seed": 2,
+    "qwen": {
+     "audio": "audio/s5_qwen_02.wav",
+     "asr": "歡迎進入智能客服系統。",
+     "cer": 0.0,
+     "hits": {},
+     "dur": 3.68,
+     "gen_sec": 1.4
+    }
+   },
+   {
+    "run": 3,
+    "sinji_rate": 155,
+    "sinji": {
+     "audio": "audio/s5_sinji_03.wav",
+     "asr": "歡迎進入智能客服系統",
+     "cer": 0.0,
+     "hits": {},
+     "dur": 2.54,
+     "gen_sec": 0.78
+    },
+    "qwen_seed": 3,
+    "qwen": {
+     "audio": "audio/s5_qwen_03.wav",
+     "asr": "歡迎進入智能客服系統。",
+     "cer": 0.0,
+     "hits": {},
+     "dur": 3.84,
+     "gen_sec": 1.38
+    }
+   }
+  ]
+ }
+]

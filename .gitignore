@@ -1,0 +1,6 @@
+models/
+tts_models/
+qwen3-tts.cpp/
+server.log
+.DS_Store
+__pycache__/
